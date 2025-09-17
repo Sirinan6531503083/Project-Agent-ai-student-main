@@ -1,0 +1,238 @@
+:root {
+  --mfu-red: #b50000;
+  --mfu-dark-red: #8b0000;
+  --mfu-light-red: #e53935;
+  --mfu-bg: #fff5f5;
+  --text-dark: #222;
+  --muted: #777;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: var(--mfu-bg);
+  margin: 0;
+  color: var(--text-dark);
+}
+
+/* ===== Header ===== */
+.topbar {
+  background-color: var(--mfu-red);
+  color: white;
+  padding: 0.8rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-img {
+  width: 40px;
+  height: 40px;
+}
+.titles h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.titles p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* ===== Actions ===== */
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.actions .secondary {
+  background-color: var(--mfu-light-red);
+  border: none;
+  padding: 0.4rem 0.8rem;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.actions .secondary:hover {
+  background-color: var(--mfu-dark-red);
+}
+
+/* ===== Chat area ===== */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.chat {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  height: 65vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 2px solid var(--mfu-red);
+}
+.msg {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  max-width: 75%;
+  word-wrap: break-word;
+}
+.user {
+  background: var(--mfu-light-red);
+  color: white;
+  align-self: flex-end;
+}
+.bot {
+  background: #fff;
+  border-left: 4px solid var(--mfu-red);
+  align-self: flex-start;
+}
+.ctx {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-left: 3px solid var(--mfu-light-red);
+  padding-left: 8px;
+}
+
+/* ===== Composer ===== */
+.composer {
+  margin-top: 1rem;
+  display: flex;
+  gap: 10px;
+}
+.composer input {
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+.composer input:focus {
+  outline: none;
+  border-color: var(--mfu-red);
+  box-shadow: 0 0 4px rgba(181, 0, 0, 0.4);
+}
+.composer button {
+  background-color: var(--mfu-red);
+  color: white;
+  padding: 0 1.5rem;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 6px;
+}
+.composer button:hover {
+  background-color: var(--mfu-dark-red);
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: var(--mfu-red);
+  color: white;
+  text-align: center;
+  padding: 0.5rem;
+}
+.footer a {
+  color: #ffcccc;
+  text-decoration: none;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
+/* กล่องแชท */
+.chat {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  height: 65vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 4px 16px rgba(181,0,0,0.15);
+}
+
+/* Bubble ของบอท */
+.msg.bot {
+  background: #fff8f8;
+  border-left: 4px solid var(--mfu-red);
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  max-width: 75%;
+}
+
+/* Bubble ของผู้ใช้ */
+.msg.user {
+  background: var(--mfu-red);
+  color: #fff;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  max-width: 75%;
+  align-self: flex-end;
+}
+
+/* แถบ Composer */
+.composer {
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(181,0,0,0.25);
+}
+.composer input {
+  flex: 1;
+  padding: 0.8rem;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+.composer button {
+  background: var(--mfu-red);
+  color: white;
+  border: none;
+  padding: 0 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.composer button:hover {
+  background: var(--mfu-dark-red);
+}
+
+/* Header */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--mfu-red);
+  padding: 0.8rem 1.2rem;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand img.logo-img {
+  width: 48px;
+  height: auto;
+}
+.brand h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+.brand p {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pypdf
+faiss-cpu
+numpy
+google-genai>=0.6.0
+jinja2
+python-docx
+pymupdf           # = PyMuPDF, ดึง text PDF ได้ดีกว่า pypdf
+requests
+beautifulsoup4
+lxml

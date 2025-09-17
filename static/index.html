@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MFU GPT — RAG Demo</title>
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/static/mfu-logo.png" alt="MFU Logo" class="logo-img" />
+      <div class="titles">
+        <h1>MFU GPT</h1>
+        <p>LLM + RAG • ผู้ช่วยตอบคำถามมหาวิทยาลัยแม่ฟ้าหลวง</p>
+      </div>
+    </div>
+    <div class="actions">
+      <label class="switch">
+        <input id="debugToggle" type="checkbox" />
+        <span>Show Context</span>
+      </label>
+      <button id="clearBtn" class="secondary">ล้างหน้าจอ</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="chat" class="chat"></div>
+
+    <div class="composer">
+      <input id="q" type="text" placeholder="พิมพ์คำถาม เช่น “ปฏิทินการศึกษาดูที่ไหน” แล้วกด Enter…" autofocus />
+      <button id="sendBtn">ส่ง</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="/dashboard" target="_blank">Dashboard</a> ·
+    <a href="https://mfu.ac.th/home.html" target="_blank">MFU Home</a>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
